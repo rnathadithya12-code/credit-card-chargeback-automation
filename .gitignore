@@ -1,0 +1,8 @@
+.env
+**/target/
+**/node_modules/
+**/dist/
+.idea/
+.vscode/
+*.log
+**/.tsupgrader/runtime-validation/standalone-result.json
